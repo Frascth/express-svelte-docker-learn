@@ -1,0 +1,19 @@
+{
+  "name": "Svelte Dev Container",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "svelte",
+  "workspaceFolder": "/app",
+  "forwardPorts": [5173],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "svelte.svelte-vscode",
+        "bradlc.vscode-tailwindcss",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ecmel.vscode-html-css",
+        "ms-vscode.vscode-typescript-next"
+      ]
+    }
+  }
+}
